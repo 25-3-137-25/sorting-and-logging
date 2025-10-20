@@ -89,4 +89,3 @@ b3 = Button(UI_frame, text="Generate Array", command=generate, bg=LIGHT_GRAY)
 b3.grid(row=2, column=0, padx=5, pady=5)
 
 window.mainloop()
-#something to test git
